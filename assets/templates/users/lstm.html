@@ -1,0 +1,35 @@
+{% extends 'users/userbase.html' %}
+{% block contents %}
+{% load static %}
+<style>
+    img {
+        width: 900px;
+        border-radius: 10px;
+    }
+
+    h4 {
+
+    }
+</style>
+<center>
+    <h3>Mean Squared Error Train: {{mean_squared_error_train }}</h3>
+    <h3>Mean Squared Error Test: {{mean_squared_error_test }}</h3>
+
+
+    <p>
+
+        <img src="{% static 'results/stock1.PNG' %}" alt="">
+    <h4>Fig-1</h4>
+    </p>
+    <p>
+
+        <img src="{% static 'results/stock2.PNG' %}" alt="">
+    <h4>Fig-2</h4>
+    </p>
+    <p>
+
+        <img src="{% static 'results/stock3.PNG' %}" alt="">
+    <h4>Fig-3</h4>
+    </p>
+</center>
+{% endblock %}
