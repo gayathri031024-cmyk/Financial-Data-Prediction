@@ -17,5 +17,3 @@ def UserLogin(request):
 def UserRegister(request):
     form = UserRegistrationForm()
     return render(request, 'UserRegistrations.html', {'form': form})
-
-
